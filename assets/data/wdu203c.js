@@ -1,4 +1,4 @@
-// Bộ thẻ có sẵn: WDU203c, sinh từ scripts/src/WDU203c_SU26_FE_De3617.md bằng scripts/gen-wdu203c.mjs.
+// Bộ thẻ có sẵn: WDU203c, sinh từ scripts/src/WDU203c_*.md bằng scripts/gen-wdu203c.mjs.
 // Mặt trước: câu hỏi kèm các phương án. Mặt sau: đáp án. Được thêm một lần vào dữ liệu người dùng (store.js).
 (window.App = window.App || {}).PACKS = (window.App.PACKS || []).concat(
 {
@@ -213,6 +213,224 @@
     [
      "Câu 50. Designers conduct formative research using a single, unified set of methods.\n\nA. True\nB. False",
      "B. False"
+    ]
+   ]
+  }
+ ]
+},
+{
+ "id": "wdu203c-re-v1",
+ "extends": "wdu203c-v1",
+ "subject": {
+  "name": "WDU203c",
+  "description": "WDU203c · Đề SU26 FE #3617, 50 câu trắc nghiệm UX",
+  "icon": "palette",
+  "color": "#f472b6"
+ },
+ "sets": [
+  {
+   "title": "Đề SU26 RE #3616 · Tổng hợp 50 câu",
+   "description": "Cả đề WDU203c SU26 RE #3616, câu 1–50 · đáp án theo dòng Đáp án trong ảnh đề trên FUFLEX, không phải đáp án chính thức.",
+   "cards": [
+    [
+     "Câu 1. Which of the following is NOT a type of passive input?\n\nA. Application data like contacts, calendar events, or user's health information (e.g., steps)\nB. Weather data\nC. Picture taken by the user using the phone camera\nD. User's current location",
+     "C. Picture taken by the user using the phone camera"
+    ],
+    [
+     "Câu 2. Which method is mainly used to create many ideas quickly?\n\nA. Evaluation\nB. Brainstorming\nC. Storyboarding\nD. Wireframing",
+     "B. Brainstorming"
+    ],
+    [
+     "Câu 3. How many personas should designers create for a design project?\n\nA. Often one or two personas are all that's needed\nB. As many personas as it takes to represent everything designers have learned in the formative work\nC. The number of personas should match the number of classes of target users that the designers identified in the formative work\nD. The more personas, the better\nE. Three to four personas are usually a sweet spot",
+     "C. The number of personas should match the number of classes of target users that the designers identified in the formative work"
+    ],
+    [
+     "Câu 4. One of the questions a wireframe cannot answer is:\n\nA. Does the overall layout make sense?\nB. Are proper navigation elements provided?\nC. Which components should appear on the screen?\nD. Is the color scheme visually appealing?",
+     "D. Is the color scheme visually appealing?"
+    ],
+    [
+     "Câu 5. Wireframes can test design concepts, as well as help designers decide among multiple ways of designing a piece of functionality.\n\nA. True\nB. False",
+     "A. True"
+    ],
+    [
+     "Câu 6. A single designer can usually conduct a test of a lo-fi prototype by him/herself.\n\nA. True\nB. False",
+     "B. False"
+    ],
+    [
+     "Câu 7. It is important not to criticize ideas during brainstorming.\n\nA. True\nB. False",
+     "A. True"
+    ],
+    [
+     "Câu 8. \"Pull\" output gives user high level of control of information access.\n\nA. True\nB. False",
+     "A. True"
+    ],
+    [
+     "Câu 9. Which new technological trend is not requiring designers to change how they prototype and test their systems?\n\nA. Proliferation of screens (smart watches, embedded displays, etc.) for which designers need to design user experiences\nB. Instrumented environments\nC. Artificial Intelligence-based systems\nD. Virtual and augmented reality\nE. None of the others",
+     "E. None of the others"
+    ],
+    [
+     "Câu 10. What technique helps designers generate ideas from existing frustrations?\n\nA. Wireframing\nB. Bug listing\nC. User testing\nD. Interface mapping",
+     "B. Bug listing"
+    ],
+    [
+     "Câu 11. What is the purpose of creating personas in UX design?\n\nA. To create a perfect design without testing\nB. To understand the needs, behaviors, and goals of target users\nC. To make the design more complex\nD. To avoid feedback from users.",
+     "B. To understand the needs, behaviors, and goals of target users"
+    ],
+    [
+     "Câu 12. What are the four main elements of User Experience?\n\nA. Value, Usability, Adaptability and Reliability\nB. Value, Usability, Adaptability and Desirability\nC. Value, Usability, Reliability and Desirability\nD. Value, Reliability, Adaptability and Desirability",
+     "B. Value, Usability, Adaptability and Desirability"
+    ],
+    [
+     "Câu 13. ____________ means \"to make an idea real or concrete.\"\n\nA. Assessment\nB. Communication\nC. Reification\nD. Reflection",
+     "C. Reification"
+    ],
+    [
+     "Câu 14. Bill Buxton claims that __________ is not just a byproduct of design, but is central to design thinking and learning.\n\nA. Sketching\nB. Beauty\nC. Functionality\nD. User Testing",
+     "A. Sketching"
+    ],
+    [
+     "Câu 15. What is the purpose of sketching in UX design?\n\nA. To finalize the design\nB. To reflect, explore, and communicate design concepts\nC. To create perfect visuals\nD. To avoid feedback from users",
+     "B. To reflect, explore, and communicate design concepts"
+    ],
+    [
+     "Câu 16. What does Norman's model of action help designers do?\n\nA. Create a rigid set of instructions for users\nB. Understand user behavior step-by-step and improve user interfaces accordingly\nC. Remove all user input from the system\nD. Focus on visual aesthetics without regard for usability",
+     "B. Understand user behavior step-by-step and improve user interfaces accordingly"
+    ],
+    [
+     "Câu 17. According to Bill Moggridge, \"A representation of a design, made before the final solution exists\" is called a:\n\nA. Time capsule\nB. Prototype\nC. Brainstorm\nD. Design representation",
+     "B. Prototype"
+    ],
+    [
+     "Câu 18. A team proposes bypassing heuristic evaluation and moving directly to user testing for a website design. How would you assess this decision based on UX evaluation principles?\n\nA. Support it, as user testing is always superior\nB. Oppose it, as heuristic evaluation is faster and finds different issues\nC. Support it, as heuristic evaluation is unnecessary\nD. Oppose it, as user testing requires more evaluators",
+     "B. Oppose it, as heuristic evaluation is faster and finds different issues"
+    ],
+    [
+     "Câu 19. In UX, \"Design\" is concerned only with the aesthetic (or beauty-related) aspects of products.\n\nA. True\nB. False",
+     "B. False"
+    ],
+    [
+     "Câu 20. It is important to be good at drawing to use sketching in UX Design.\n\nA. True\nB. False",
+     "B. False"
+    ],
+    [
+     "Câu 21. Besides usability testing, what is another research method that can be conducted remotely?\n\nA. Product assembly\nB. Diary studies\nC. Server maintenance\nD. Eye-tracking in physical stores",
+     "B. Diary studies"
+    ],
+    [
+     "Câu 22. Which of the following is the MOST TRUE about social exchange theory?\n\nA. People consider the economic value to themselves of any given social exchange.\nB. People think about the risk to themselves primarily in considering social exchanges.\nC. People are really bad at guessing the cost/benefit of any given social exchange.\nD. People use trust as a basis to make a cost/benefit guess on the value of a social exchange.",
+     "D. People use trust as a basis to make a cost/benefit guess on the value of a social exchange."
+    ],
+    [
+     "Câu 23. Which of the following is NOT a reason you would want to have a high response rate?\n\nA. If you want to be more confident that you've detected a difference/change.\nB. If your population is very heterogeneous.\nC. If you want to be able to conduct more complicated statistical analyses.\nD. If you want to detect smaller, or more subtle differences/changes.",
+     "C. If you want to be able to conduct more complicated statistical analyses."
+    ],
+    [
+     "Câu 24. Which of the following would NOT be an example of a sampling frame?\n\nA. A social media site, like Twitter\nB. An organization's email directory\nC. All phone numbers in the U.S.\nD. User names of everyone who logged into the site this month",
+     "A. A social media site, like Twitter"
+    ],
+    [
+     "Câu 25. (Câu gốc kèm ảnh chụp màn hình bảng chấm công \"Time Sheet\" cùng ghi chú đánh giá: \"Finding 1. No Option to delete or modify Time Sheet entries. Severity: 4. Heuristic(s) Violated: Navigation… Recommendation: System should accommodate user reviewing, modifying, or deleting time sheet entries as allowed by employer settings.\" Ảnh không có trong app.)\nWhat heuristic does this violate?\n\nA. User control and freedom\nB. Error prevention\nC. Visibility of system status\nD. Recognition vs recall",
+     "A. User control and freedom\n\nGhi chú: câu gốc kèm ảnh chụp màn hình bảng chấm công \"Time Sheet\"; ảnh không hiển thị trong app, đáp án theo ảnh đề."
+    ],
+    [
+     "Câu 26. Which of the following is an example of purposive sampling?\n\nA. Asking your female friends to respond to a survey via Facebook and Twitter requests.\nB. Asking people who use a site's shopping cart how they feel about that experience.\nC. Emailing a random sample of employees who started at the company this year based on a list provided by HR.\nD. Asking one group of respondents to forward the survey invite to their social networks.",
+     "B. Asking people who use a site's shopping cart how they feel about that experience."
+    ],
+    [
+     "Câu 27. What term is used to describe the actual questions you ask people?\n\nA. Respondent\nB. Instrument\nC. Frame\nD. Population",
+     "B. Instrument"
+    ],
+    [
+     "Câu 28. Which of the following is NOT something to think about if you are going to use Amazon's Mechanical Turk to recruit respondents?\n\nA. How to pay a fair wage to Turkers\nB. The shakiness of the demographic data about Turkers\nC. How to check for the validity of responses\nD. Response rates for Turkers",
+     "D. Response rates for Turkers"
+    ],
+    [
+     "Câu 29. Which of the following is NOT a best practice when creating ordinal closed-ended questions?\n\nA. Provide a balanced scale\nB. Use specific metrics rather than vague quantifiers\nC. Avoid labeling response categories\nD. Choose between unipolar and bipolar scales",
+     "C. Avoid labeling response categories"
+    ],
+    [
+     "Câu 30. Which of the following is NOT a way to increase the perceived benefit of participating in a survey?\n\nA. Specify how the survey results will be used\nB. Identify the trustworthiness of the sponsoring organization\nC. Make the survey as short as possible\nD. Stress that opportunities to respond are limited",
+     "C. Make the survey as short as possible"
+    ],
+    [
+     "Câu 31. (Choose 2 answers) Which of the following methods are effective for gathering user needs? (More than one answer may be correct)\n\nA. User interviews\nB. Surveys\nC. Ignoring negative feedback\nD. Copying competitors' features",
+     "A. User interviews\nB. Surveys"
+    ],
+    [
+     "Câu 32. Which of the following best describes the correct approach to note-taking?\n\nA. Writing down only the main ideas using brief phrases and key details.\nB. Recording only the information that won't be captured by audio or video.\nC. Accepting that there isn't a single correct method for taking notes.\nD. Noting only the follow-up questions you plan to ask later in the conversation.",
+     "C. Accepting that there isn't a single correct method for taking notes."
+    ],
+    [
+     "Câu 33. Which of the following is an essential component of a semi-structured interview?\n\nA. Strict adherence to a script with no flexibility\nB. A list of guiding questions with flexibility to explore unexpected responses\nC. A completely open conversation with no prepared questions\nD. A series of yes/no questions to gather quick data",
+     "B. A list of guiding questions with flexibility to explore unexpected responses"
+    ],
+    [
+     "Câu 34. In-situ observation is particularly useful for:\n\nA. Understanding user behavior in their natural environment\nB. Testing the technical performance of a product\nC. Conducting large-scale surveys\nD. Gathering statistical data on user preferences",
+     "A. Understanding user behavior in their natural environment"
+    ],
+    [
+     "Câu 35. What is the main goal of conducting a contextual inquiry in user needs assessment?\n\nA. To gather quantitative data for statistical analysis\nB. To understand the context in which a product is used and how it influences user behavior\nC. To create archetypes of different user groups\nD. To assess the effectiveness of a product feature through experiments",
+     "B. To understand the context in which a product is used and how it influences user behavior"
+    ],
+    [
+     "Câu 36. Among responses by interview participants that are relevant to your overarching question, what should you pay particular attention to?\n\nA. Answers that confirm what you know.\nB. Answers that are surprising or unexpected.\nC. Answers delivered without emotion.\nD. Answers that show off the participant's cleverness.",
+     "B. Answers that are surprising or unexpected."
+    ],
+    [
+     "Câu 37. Which of the following best describes qualitative research in the context of UX?\n\nA. Research focused on numerical data and statistics\nB. Research aimed at understanding user behaviors and motivations through observation and interviews\nC. Research that uses large-scale surveys to gather user opinions\nD. Research that tests the usability of a product through automated tools",
+     "B. Research aimed at understanding user behaviors and motivations through observation and interviews"
+    ],
+    [
+     "Câu 38. Why does the course recommend avoiding leading questions?\n\nA. They make interviews shorter\nB. They can bias participant responses\nC. They are easier to transcribe\nD. They require ethical approval",
+     "B. They can bias participant responses"
+    ],
+    [
+     "Câu 39. Which of the following are techniques that might be used in qualitative data analysis?\nI. Clustering\nII. Running a statistical regression\nIII. Finding patterns\n\nA. I only\nB. III only\nC. I and III\nD. I, II and III",
+     "C. I and III"
+    ],
+    [
+     "Câu 40. In a semi-structured interview, why would you want to avoid a question such as \"Was it because you didn't know about the 'undo' feature that you were unable to complete the task?\"\nI. It is leading -- you are feeding a possible answer to the participant.\nII. It is closed-ended -- this is a yes-or-no question.\nIII. It is judgmental -- you are suggesting that the participant's lack of knowledge was a problem.\n\nA. I and II\nB. I and III\nC. II and III\nD. I, II and III",
+     "D. I, II and III"
+    ],
+    [
+     "Câu 41. Which of the following is an example of a good use of a post-test questionnaire?\n\nA. Asking open-ended questions where participants can give any answer that comes to mind\nB. Asking follow-up questions to understand why participants gave answers that they did\nC. Obtaining quantified measures of participants' subjective reactions to using a system\nD. Measuring the time it takes participants to complete a task",
+     "C. Obtaining quantified measures of participants' subjective reactions to using a system"
+    ],
+    [
+     "Câu 42. Which of the following actions is not essential when observing a user testing session?\n\nA. Recording the user's on-screen interactions\nB. Capturing audio of the participant's verbal thoughts\nC. Interrupting to inform the user as soon as they complete a task\nD. Using a log sheet to note the timing of major usability problems",
+     "C. Interrupting to inform the user as soon as they complete a task"
+    ],
+    [
+     "Câu 43. A basic ethical principle of research involving human subjects that states that researchers need to confirm that participants in a study know the purpose of the study, what they will be asked to do, their right to withdraw or refuse to comply with aspects of the study, and what will be done with the data is ____________.\n\nA. Usability\nB. Perceived usefulness\nC. Acquiescence\nD. Informed Consent",
+     "D. Informed Consent"
+    ],
+    [
+     "Câu 44. When making a recommendation for how to address a problem, you should consider all of the following EXCEPT:\n\nA. Identifying best practices from competitors' products\nB. Declining to provide a recommendation, admitting you have no good ideas\nC. Suggesting further research to better characterize the problem\nD. Recommending an iterative design process to find the best solution",
+     "B. Declining to provide a recommendation, admitting you have no good ideas"
+    ],
+    [
+     "Câu 45. What is a key feature of formative tests in UX research?\n\nA. They are designed to prove the effectiveness of a design\nB. They focus on finding usability issues and improving the design in future iterations\nC. They require large sample sizes for statistical analysis\nD. They measure the performance of a product under controlled conditions",
+     "B. They focus on finding usability issues and improving the design in future iterations"
+    ],
+    [
+     "Câu 46. What is the most appropriate way for a user test moderator to respond when a participant expresses confusion?\n\nA. Ignore the confusion and continue with the tasks\nB. Prompt the participant with clarifying questions to understand the issue better\nC. Provide the participant with answers to solve the problem\nD. Encourage the participant to skip the task",
+     "B. Prompt the participant with clarifying questions to understand the issue better"
+    ],
+    [
+     "Câu 47. Why should tasks be realistic and verifiable in usability tests?\n\nA. To meet academic standards\nB. To simplify data entry\nC. To mirror real behavior and allow measurable outcomes\nD. To impress clients",
+     "C. To mirror real behavior and allow measurable outcomes"
+    ],
+    [
+     "Câu 48. What is the primary goal of user testing in UX design?\n\nA. To increase the aesthetic appeal of the product\nB. To evaluate how effectively a design helps users accomplish their tasks\nC. To reduce the cost of product development\nD. To gather marketing data for promotional strategies",
+     "B. To evaluate how effectively a design helps users accomplish their tasks"
+    ],
+    [
+     "Câu 49. Formal research methods are always preferable to informal methods for doing formative research.\n\nA. True\nB. False",
+     "B. False"
+    ],
+    [
+     "Câu 50. What does the concept of \"demand characteristics\" warn us about when applied to user testing?\n\nA. Participants will perform differently when observed than they would if they were on their own\nB. Participants are likely to tell us what they think we want to hear\nC. Participants who receive monetary compensation will typically perform better on tasks than those who don't\nD. Researchers shouldn't ask participants to do anything in particular, rather they should let participants decide what to do",
+     "B. Participants are likely to tell us what they think we want to hear"
     ]
    ]
   }

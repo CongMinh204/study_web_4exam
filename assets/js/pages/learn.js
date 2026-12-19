@@ -78,8 +78,16 @@
       </div>`;
   }
 
+  // Chạm vào chỗ trống bất kỳ sau khi trả lời sai cũng tính là "Tiếp tục"
+  let tapAdvance = null;
+  function clearTapAdvance() {
+    if (tapAdvance) document.removeEventListener("click", tapAdvance);
+    tapAdvance = null;
+  }
+
   function ask() {
     clearTimeout(advanceTimer);
+    clearTapAdvance();
     if (!queue.length) return remaining().length ? roundDone() : finished(false);
     const card = queue.shift();
     const box = boxOf(card);
@@ -258,6 +266,18 @@
     }
     document.getElementById("continue").addEventListener("click", ask);
     document.getElementById("continue").focus({ preventScroll: true });
+    if (!correct) {
+      // Trễ một nhịp để cú chạm vừa chọn đáp án không bị tính luôn; bỏ qua nút/liên kết/hộp thoại
+      const armed = current;
+      advanceTimer = setTimeout(() => {
+        if (current !== armed) return;
+        tapAdvance = (e) => {
+          if (e.target.closest("button, a, input, textarea, select, .modal")) return;
+          ask();
+        };
+        document.addEventListener("click", tapAdvance);
+      }, 300);
+    }
   }
 
   function roundDone() {

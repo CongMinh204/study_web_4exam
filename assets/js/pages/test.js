@@ -236,7 +236,7 @@
           <h2>${graded.score >= 80 ? "Xuất sắc!" : graded.score >= 50 ? "Khá tốt, cố thêm chút nữa" : "Cần ôn thêm"}</h2>
           <p>Đúng ${graded.correctCount} / ${graded.total} câu${wrong.length ? ` · ${wrong.length} câu cần ôn lại` : ""}.</p>
           <div class="score__actions">
-            ${wrong.length ? `<a class="btn btn-primary" href="flashcards.html?set=${set.id}&cards=${[...new Set(wrong.map((r) => r.question.cardId))].join(",")}">${icon("layers")}Ôn lại câu sai</a>` : ""}
+            ${wrong.length ? `<a class="btn btn-primary" href="learn.html?set=${set.id}&cards=${[...new Set(wrong.map((r) => r.question.cardId))].join(",")}">${icon("brain")}Ôn lại câu sai</a>` : ""}
             <button class="btn ${wrong.length ? "btn-secondary" : "btn-primary"}" type="button" id="again">${icon("rotate")}Làm bài mới</button>
             <a class="btn btn-secondary" href="set.html?id=${set.id}">Về học phần</a>
           </div>
